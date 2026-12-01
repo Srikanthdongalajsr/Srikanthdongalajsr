@@ -53,7 +53,7 @@ Instructor at [Codebasics](https://codebasics.io/bootcamps/ai-engineering-bootca
 
 <!-- VIDEOS:START -->
 <p>
-<a href="https://www.youtube.com/watch?v=VzIJMkuYtpY" title="How Websites Run Chrome's Built-in AI for Free"><img src="https://i.ytimg.com/vi/VzIJMkuYtpY/mqdefault.jpg" width="49%" alt="How Websites Run Chrome's Built-in AI for Free"></a>
+<a href="https://www.youtube.com/watch?v=VzIJMkuYtpY" title="How Websites Use Chrome's Built-in AI for Free"><img src="https://i.ytimg.com/vi/VzIJMkuYtpY/mqdefault.jpg" width="49%" alt="How Websites Use Chrome's Built-in AI for Free"></a>
 <a href="https://www.youtube.com/watch?v=Oq8yLxrqxFE" title="What Actually Gets You AI Interview Calls"><img src="https://i.ytimg.com/vi/Oq8yLxrqxFE/mqdefault.jpg" width="49%" alt="What Actually Gets You AI Interview Calls"></a>
 </p>
 <!-- VIDEOS:END -->
